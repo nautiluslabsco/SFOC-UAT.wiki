@@ -1,7 +1,5 @@
 # UAT Automation RulesEngine
 
-[https://github.com/nautiluslabsco/SFOC-UAT.git](https://github.com/nautiluslabsco/SFOC-UAT.git)
-
 How to:
 
 1. Clone git repo (referenced above)
