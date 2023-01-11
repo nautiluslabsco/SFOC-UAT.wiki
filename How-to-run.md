@@ -1,6 +1,4 @@
-# UAT Automation RulesEngine
-
-How to:
+# How to:
 
 1. Clone git repo (referenced above)
 2. Open main.py
