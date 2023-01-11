@@ -60,4 +60,11 @@ How to:
     ```
     
 
-Note: Results are currently output in terminal
+
+
+# Output File
+Results file now outputs in folder where script is executed.  
+Name format goes as follows:
+`<Feature Name>_<Ship ID> <Date>_<Time>.csv`
+
+
